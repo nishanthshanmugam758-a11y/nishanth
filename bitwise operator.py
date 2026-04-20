@@ -1,0 +1,10 @@
+a=72
+b=85
+print(a<<5)
+print(b>>3)
+print(a<<2)
+print(b>>6)
+print(a&b)
+print(a/b)
+print(a^b)
+print(~a)
